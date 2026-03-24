@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#F5A623</color>
+    <color name="accent_dark">#D4901F</color>
+    <color name="bg_card">#161616</color>
+    <color name="bg_primary">#0D0D0D</color>
+    <color name="border">#1F1F1F</color>
+    <color name="danger">#FF3B30</color>
+    <color name="success">#4CD964</color>
+    <color name="text_dim">#3A3A3A</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#8E8E93</color>
+    <string name="app_name">Thermasense</string>
+    <string name="connect">Connect</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="no_device">No device</string>
+    <string name="waiting">Waiting for data…</string>
+    <string name="warning_msg">Water has reached the required temperature!</string>
+    <string name="warning_title">WARNING</string>
+    <style name="DarkDialog" parent="Theme.MaterialComponents.Dialog">
+        <item name="colorPrimary">#F5A623</item>
+        <item name="colorSurface">#1A1A1A</item>
+        <item name="colorOnSurface">#FFFFFF</item>
+        <item name="android:background">#1A1A1A</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textColorPrimary">#FFFFFF</item>
+        <item name="android:textColorSecondary">#AAAAAA</item>
+        <item name="materialAlertDialogTitleTextStyle">@style/DialogTitle</item>
+        <item name="android:windowBackground">@drawable/dialog_bg</item>
+    </style>
+    <style name="DialogTitle" parent="MaterialAlertDialog.MaterialComponents.Title.Text">
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+    <style name="Theme.Thermasense" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">#F5A623</item>
+        <item name="colorPrimaryVariant">#D4901F</item>
+        <item name="colorOnPrimary">#0D0D0D</item>
+        <item name="colorSurface">#161616</item>
+        <item name="colorOnSurface">#FFFFFF</item>
+        <item name="android:windowBackground">#0D0D0D</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">#0D0D0D</item>
+    </style>
+</resources>

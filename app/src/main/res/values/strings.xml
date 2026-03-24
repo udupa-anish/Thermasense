@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Thermasense</string>
+    <string name="connect">Connect</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="no_device">No device</string>
+    <string name="waiting">Waiting for data…</string>
+    <string name="warning_title">WARNING</string>
+    <string name="warning_msg">Water has reached the required temperature!</string>
+</resources>
